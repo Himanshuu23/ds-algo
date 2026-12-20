@@ -3,6 +3,8 @@ using namespace std;
 
 /*
 For an array arr of length n, each element arr[i] contributes to multiple subarrays. Specifically, it appears in (i + 1) * (n - i) subarrays. Since choices for {0...i} -> i + 1 options and {i ... n - 1} -> n - i options
+i + 1 = number of possible starting positions ending at element a[i]
+n - i = number of possible ending positions at eleement a[i]
 */
 
 int main() {
