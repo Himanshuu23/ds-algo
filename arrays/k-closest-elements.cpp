@@ -16,7 +16,7 @@ vector<int> bruteForce(vector<int>& nums, int k, int x) {
     return result;
 }
 
-// using two pointers: trying to find the range of elements of k size - O(n-k), O(1)
+// using two pointers: trying to find the range of elements of k size - O(n-k), O(1) - assumes array is sorted
 vector<int> usingTwoPointers(vector<int>& nums, int k, int x) {
     int l = 0, r = nums.size() - 1;
     while (r - l >= k) { // since for valid range of k elements the difference in first and last index would be k - 1 but total elements would be k which is r - l + 1 = k (length)
