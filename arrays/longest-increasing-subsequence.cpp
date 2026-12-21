@@ -6,6 +6,11 @@ using namespace std;
 typedef long long ll;
 
 // patience sorting - nlogn
+/*
+tails[i] stores smallest possible ending element of increasing subsequence of length i + 1
+For every element x, lower_bound() finds the first element in tails that is greater than or equal to x
+If no such element exists, append x because we can form a longer increasing subsequence. Otherwise, replace that element with x to maintain the smallest possible ending value making it easier to extend the subsequence later.
+*/
 int lengthOfLIS(vector<int>& v) {
 	int n = v.size();
 	vector<int> tails;
